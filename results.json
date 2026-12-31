@@ -1,0 +1,20 @@
+{
+  "362": {
+    "file": "mnist362.jelly",
+    "bytes": 362,
+    "weights": 2183,
+    "literal_bytes": 274,
+    "count": 10000,
+    "correct": 9906,
+    "invalid": 0,
+    "sha256": "f198ae6052e882266d99a8ec096e9c476989df3fbd214144bd3f35613f3d1d1a",
+    "predictions_sha256": "47ff0dc5cd70b3480b431a1215e993c7452bc00a28cdaf0c9dc7bcf07a68c1d6",
+    "method": "Jelly"
+  },
+  "test_round": {
+    "362": 9906,
+    "350": 9890,
+    "338": 9899,
+    "325": 9889
+  }
+}
